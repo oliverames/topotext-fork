@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** My changes are in the original now, so I don't need this copy.
 
 This is my fork of [TopoText](https://github.com/mattt/TopoText) by Mattt, a Swift package that reads the Notes app's database on a Mac.
 
